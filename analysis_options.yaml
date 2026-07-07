@@ -1,0 +1,13 @@
+# Configura l'analisi statica del codice Dart.
+#
+# Gli errori e gli avvisi vengono mostrati nell'IDE
+# oppure tramite il comando `flutter analyze`.
+
+# Attiva le regole di lint consigliate per Flutter.
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  # Permette di aggiungere o disattivare regole specifiche.
+  rules:
+    # avoid_print: false
+    # prefer_single_quotes: true

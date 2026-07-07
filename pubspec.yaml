@@ -1,0 +1,45 @@
+# Nome del progetto Flutter.
+name: study_board
+
+# Breve descrizione dell'applicazione.
+description: "Applicazione Flutter per la gestione del percorso di studio universitario."
+
+# Impedisce la pubblicazione automatica su pub.dev.
+publish_to: 'none'
+
+# Versione dell'app e numero di build.
+version: 1.0.0+1
+
+# Versione minima del Dart SDK richiesta.
+environment:
+  sdk: ^3.11.5
+
+# Dipendenze usate dall'applicazione.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icone in stile Cupertino.
+  cupertino_icons: ^1.0.8
+
+  # Persistenza locale di profili, esami e calendario.
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Calcolo dell'hash del PIN.
+  crypto: ^3.0.7
+
+  # Apertura dei link UniUrb nel browser.
+  url_launcher: ^6.3.2
+
+# Dipendenze usate solo durante sviluppo e test.
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Regole di lint per mantenere il codice più pulito.
+  flutter_lints: ^6.0.0
+
+flutter:
+  # Abilita le icone Material nell'app.
+  uses-material-design: true
