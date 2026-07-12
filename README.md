@@ -139,10 +139,31 @@ Sono stati inoltre corretti alcuni overflow grafici introducendo layout scrollab
 
 ## Avvio del progetto
 
-Per installare le dipendenze:
+Dopo aver scaricato il progetto da GitHub ed estratto l'archivio ZIP, aprire con Visual Studio Code la cartella principale del progetto, cioè quella contenente il file `pubspec.yaml`.
+
+Se necessario, posizionarsi nella cartella del progetto:
 
 ```bash
+cd study_board_uniurb_Edoardo_Gambini-main
+```
+
+Per pulire eventuali file temporanei e installare tutte le dipendenze del progetto:
+
+```bash
+flutter clean
 flutter pub get
+```
+
+Per verificare l'assenza di errori nel codice:
+
+```bash
+flutter analyze
+```
+
+Per eseguire i test automatici presenti nel progetto:
+
+```bash
+flutter test
 ```
 
 Per avviare l'app su Chrome:
@@ -150,6 +171,8 @@ Per avviare l'app su Chrome:
 ```bash
 flutter run -d chrome --web-port 8080
 ```
+
+L'utilizzo della porta `8080` mantiene costante l'origine del browser, evitando la creazione di archivi Hive differenti durante lo sviluppo.
 
 Per avviare l'app su un dispositivo o emulatore Android:
 
